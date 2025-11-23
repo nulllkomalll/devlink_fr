@@ -1,0 +1,27 @@
+
+:root{
+  --primary: #4F46E5;
+  --primary-hover: #4338CA;
+  --success: #22C55E;
+  --bg-body: #F5F7FB;
+  --bg-card: #ffffff;
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --border: #e5e7eb;
+  --glass-bg: rgba(255,255,255,0.7);
+  --glass-border: rgba(255,255,255,0.5);
+  --shadow: 0 6px 18px -8px rgba(15,23,42,0.08);
+  --shadow-hover: 0 10px 25px -12px rgba(15,23,42,0.12);
+}
+
+[data-theme="dark"]{
+  --bg-body: #0b1220;
+  --bg-card: #0f1724;
+  --text-main: #e6eef8;
+  --text-muted: #9ca3af;
+  --border: #1f2937;
+  --glass-bg: rgba(17,24,39,0.6);
+  --glass-border: rgba(255,255,255,0.03);
+  --shadow: 0 8px 30px -12px rgba(0,0,0,0.6);
+  --shadow-hover: 0 16px 40px -20px rgba(0,0,0,0.6);
+}

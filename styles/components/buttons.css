@@ -1,0 +1,5 @@
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem 1rem;border-radius:.5rem;border:none;cursor:pointer;font-weight:700}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-hover);transform:translateY(-1px)}
+.btn-icon{background:transparent;border-radius:999px;padding:.45rem;color:var(--text-muted);border:none;cursor:pointer}
+.btn-icon:hover{background:rgba(0,0,0,0.04)}
